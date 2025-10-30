@@ -356,7 +356,6 @@ void audit_log_lsm_data(struct audit_buffer *ab,
 		if (a->u.net->netif > 0) {
 			struct net_device *dev;
 
-			/* NOTE: we always use init's namespace */
 			dev = dev_get_by_index(&init_net, a->u.net->netif);
 			if (dev) {
 				audit_log_format(ab, " netif=%s", dev->name);

@@ -158,10 +158,10 @@ struct lsm_static_calls_table
 	};
 
 static __initdata bool debug;
-#define init_debug(...)						\
-	do {							\
-		if (debug)					\
-			pr_info(__VA_ARGS__);			\
+#define init_debug(...)				
+	do {							
+		if (debug)					
+			pr_info(__VA_ARGS__);			
 	} while (0)
 
 static bool __init is_enabled(struct lsm_info *lsm)
